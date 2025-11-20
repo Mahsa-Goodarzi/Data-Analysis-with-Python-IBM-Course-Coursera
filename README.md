@@ -1,4 +1,4 @@
-# IBM Data Analysis with Python Portfolio
+# IBM Data Analysis with Python
 
 This repository contains a collection of projects and Jupyter Notebooks completed as part of the **IBM Data Analysis with Python** professional certificate on **Coursera**.
 
