@@ -1,6 +1,6 @@
 # IBM Data Analysis with Python
 
-This repository contains a collection of projects and Jupyter Notebooks completed as part of the [**IBM Data Analysis with Python**](https://www.coursera.org/learn/data-analysis-with-python) course, offered by IBM on **Coursera**.
+This repository contains a collection of projects and Jupyter Notebooks completed as part of the [**Data Analysis with Python**](https://www.coursera.org/learn/data-analysis-with-python) course, offered by **IBM** on **Coursera**.
 
 The projects are organized sequentially according to the course modules (Modules 1-5) and culminate in a final capstone project (Module 6). They demonstrate the end-to-end data science workflow, from raw data processing to building accurate predictive models.
 
